@@ -4,4 +4,4 @@ Målpind : [Se målpind](https://github.com/selincprzl/Studieteknik/wiki/M%C3%A5
 
 ### Markdown: [Se tutorial](https://www.markdowntutorial.com/)
 
-![Italic](https://ibb.co/WHBnB48)
+[Italic](https://ibb.co/WHBnB48)
