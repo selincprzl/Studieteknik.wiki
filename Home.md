@@ -10,3 +10,8 @@ Målpind : [Se målpind](https://github.com/selincprzl/Studieteknik/wiki/M%C3%A5
 * [Images](https://ibb.co/4jqqJNZ)
 * [Lists](https://ibb.co/84jXpz7)
 * [Paragraphs](https://ibb.co/ZJsMfGZ)
+
+Softwareudviklingsmodel
+* Vandfaldmodellen
+* Argil
+* Argil
