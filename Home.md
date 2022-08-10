@@ -6,7 +6,7 @@ Målpind : [Se målpind](https://github.com/selincprzl/Studieteknik/wiki/M%C3%A5
 
 * [Italic](https://ibb.co/WHBnB48)
 * [Headers](https://ibb.co/pLvn1YR)
-* [Links] (https://ibb.co/dQhFKY1)
-* [Images] (https://ibb.co/4jqqJNZ)
-* [Lists] (https://ibb.co/84jXpz7)
-* [Paragraphs] (https://ibb.co/ZJsMfGZ)
+* [Links](https://ibb.co/dQhFKY1)
+* [Images](https://ibb.co/4jqqJNZ)
+* [Lists](https://ibb.co/84jXpz7)
+* [Paragraphs](https://ibb.co/ZJsMfGZ)
