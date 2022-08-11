@@ -21,3 +21,5 @@ Softwareudviklingsmodel
 
 * [Wireframe](https://github.com/selincprzl/Studieteknik/wiki/Wireframe)
 * [Mockup](https://github.com/selincprzl/Studieteknik/wiki/Mockup)
+
+* [UseCase]https://github.com/selincprzl/Studieteknik/wiki/UseCase
