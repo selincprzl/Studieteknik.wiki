@@ -13,7 +13,7 @@ Målpind : [Se målpind](https://github.com/selincprzl/Studieteknik/wiki/M%C3%A5
 
 Softwareudviklingsmodel
 * Vandfaldmodellen
-* Argil
-* Argil
+* Agile
+* Agile
 
 [My burndown chart](https://github.com/users/selincprzl/projects/1/views/1)
