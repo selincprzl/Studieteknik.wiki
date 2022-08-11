@@ -16,5 +16,7 @@ Softwareudviklingsmodel
 * Agile
 * Agile
 
+[Wireframe](https://github.com/selincprzl/Studieteknik/wiki/Wireframe)
+
 [My burndown chart](https://github.com/users/selincprzl/projects/1/views/1)
 
