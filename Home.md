@@ -5,7 +5,7 @@ Målpind : [Se målpind](https://github.com/selincprzl/Studieteknik/wiki/M%C3%A5
 ### Markdown: [Se tutorial](https://www.markdowntutorial.com/)
 
 * [Italic](https://github.com/selincprzl/Studieteknik/blob/main/1.PNG)
-* [Headers](https://ibb.co/pLvn1YR)
+* [Headers](https://github.com/selincprzl/Studieteknik/blob/main/2.PNG)
 * [Links](https://ibb.co/dQhFKY1)
 * [Images](https://ibb.co/4jqqJNZ)
 * [Lists](https://ibb.co/84jXpz7)
