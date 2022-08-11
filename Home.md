@@ -19,5 +19,5 @@ Softwareudviklingsmodel
 
 [My burndown chart](https://github.com/users/selincprzl/projects/1/views/1)
 
-[Wireframe](https://github.com/selincprzl/Studieteknik/wiki/Wireframe)
-[Mockup](https://github.com/selincprzl/Studieteknik/wiki/Mockup)
+* [Wireframe](https://github.com/selincprzl/Studieteknik/wiki/Wireframe)
+* [Mockup](https://github.com/selincprzl/Studieteknik/wiki/Mockup)
