@@ -6,10 +6,10 @@ Målpind : [Se målpind](https://github.com/selincprzl/Studieteknik/wiki/M%C3%A5
 
 * [Italic](https://github.com/selincprzl/Studieteknik/blob/main/1.PNG)
 * [Headers](https://github.com/selincprzl/Studieteknik/blob/main/2.PNG)
-* [Links](https://ibb.co/dQhFKY1)
-* [Images](https://ibb.co/4jqqJNZ)
-* [Lists](https://ibb.co/84jXpz7)
-* [Paragraphs](https://ibb.co/ZJsMfGZ)
+* [Links](https://github.com/selincprzl/Studieteknik/blob/main/3.PNG)
+* [Images](https://github.com/selincprzl/Studieteknik/blob/main/4.PNG)
+* [Lists](https://github.com/selincprzl/Studieteknik/blob/main/6.1.PNG)
+* [Paragraphs](https://github.com/selincprzl/Studieteknik/blob/main/7.PNG)
 
 Softwareudviklingsmodel
 * Vandfaldmodellen
